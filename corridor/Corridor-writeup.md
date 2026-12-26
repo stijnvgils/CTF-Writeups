@@ -1,4 +1,4 @@
-Tryhackme - corridor
+# Tryhackme - corridor
 
 - Write-Up Author: stijn.vgils
 
@@ -9,8 +9,6 @@ Tryhackme - corridor
 <small>note for other beginners: it can take a while to get to the right steps in these challenges. This writeup is meant as a guide for when youre stuck, don't get demotivated just because trial and error wasn't documented; there was definitely a lot of trial and error in most of the challenges I do.</small>
 
 ---
-
-# Writeup
 
 ## Enumeration
 
